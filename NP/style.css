@@ -6,7 +6,7 @@
 }
 .heart{
     min-height: 100vh;
-    background: url(/img/YyM.jpg);
+    background: url("img/YyM.jpg");
     overflow: hidden;
 
 }
@@ -29,7 +29,7 @@ span.valentine::before{
 position: absolute;
 width: 100%;
 height: 100%;
-background: url('/heart.png') ;
+background: url('heart.png') ;
 background-size: cover;
 animation: moveShape 1s linear infinite;
 
@@ -44,3 +44,4 @@ animation: moveShape 1s linear infinite;
         transform: translate(300px,0) rotate(360deg);
 }  
  }
+
